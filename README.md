@@ -109,57 +109,6 @@ Endpoints:
 
 - `GET /transactions` - get authenticated user transaction history
 
-## Example Requests
-
-### Register
-
-```json
-{
-  "email": "user@example.com",
-  "password": "StrongPass123"
-}
-```
-
-### Verify OTP
-
-```json
-{
-  "email": "user@example.com",
-  "otp": "123456"
-}
-```
-
-### Fund Wallet
-
-```json
-{
-  "currency": "NGN",
-  "amount": "50000.00",
-  "idempotencyKey": "fund-001"
-}
-```
-
-### Convert
-
-```json
-{
-  "fromCurrency": "NGN",
-  "toCurrency": "USD",
-  "amount": "10000.00",
-  "idempotencyKey": "convert-001"
-}
-```
-
-### Trade
-
-```json
-{
-  "fromCurrency": "USD",
-  "toCurrency": "NGN",
-  "amount": "50.00",
-  "idempotencyKey": "trade-001"
-}
-```
 
 ## Architecture Notes
 
