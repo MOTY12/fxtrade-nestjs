@@ -44,54 +44,6 @@ $ npm run start:dev
 $ npm run start:prod
 ```
 
-## Run tests
-
-```bash
-# FX Trading App Backend
-
-NestJS backend for an FX trading app with PostgreSQL, TypeORM, JWT auth, email OTP verification, wallet balances, FX conversion/trading, cached live rates, and transaction history.
-
-## Database Choice
-
-This implementation uses **PostgreSQL**.
-
-## Features
-
-- User registration with OTP email verification
-- Login for verified users
-- Multi-currency wallet balances
-- Wallet funding for NGN and other currencies
-- Real-time FX rate lookup via third-party API
-- In-memory FX rate caching with TTL
-- Retry + fallback to last known rate if provider fails
-- NGN-to-foreign and foreign-to-NGN conversion/trade endpoints
-- Atomic wallet balance updates with database transactions
-- Transaction history for funding, conversion, and trade activity
-- Swagger docs at `/docs`
-
-## Tech Stack
-
-- NestJS
-- TypeORM
-- PostgreSQL
-- JWT + Passport
-- Nodemailer (SMTP / Gmail app password style setup)
-- Decimal.js for currency precision
-- Swagger / OpenAPI
-
-## Project Structure
-
-```text
-src/
-  auth/
-  common/
-  fx-rate/
-  mailer/
-  transactions/
-  users/
-  wallet/
-```
-
 ## Setup
 
 ### 1. Install dependencies
